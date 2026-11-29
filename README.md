@@ -390,4 +390,4 @@ The test suite uses mocked agent/tool responses and does not require live Groq o
 
 ## Source and Licensing
 
-See [UPSTREAM_NOTICE.md](UPSTREAM_NOTICE.md) for the source-provenance and licensing note. Confirm the applicable license and preserve any required notices before redistributing the project.
+MIT
